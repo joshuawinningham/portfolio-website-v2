@@ -1,0 +1,70 @@
+/* tokens.css · Exercise 1 (Day 1)
+ *
+ * TODO
+ * - System tier on :root: spacing scale (--sys-space-*), type scale, radii.
+ * - Default brand tier on :root: --brand-primary, --brand-font, surface/ink colors.
+ * - Event themes: [data-theme="harbor"] and [data-theme="ember"] override BRAND tokens only.
+ * - Component tier: --comp-btn-*, --comp-card-*, --comp-countdown-* read from brand tokens.
+ *
+ * Day 5: add [data-theme="grove"] with brand overrides only.
+ */
+:root {
+  /* Spacing scale */
+  --sys-space-1: 0.25rem;
+  --sys-space-2: 0.5rem;
+  --sys-space-3: 0.75rem;
+  --sys-space-4: 1rem;
+  --sys-space-6: 1.5rem;
+  --sys-space-8: 2rem;
+
+  /* Type scale */
+  --sys-text-sm: 0.875rem;
+  --sys-text-base: 1rem;
+  --sys-text-lg: 1.25rem;
+  --sys-text-xl: 2rem;
+
+  /* Shape */
+  --sys-radius: 0.5rem;
+
+  /* Brand: default event */
+  --brand-primary: #1f4fd8;
+  --brand-on-primary: #ffffff;
+  --brand-surface: #ffffff;
+  --brand-ink: #14213d;
+  --brand-muted: #5b6475;
+  --brand-font: system-ui, sans-serif;
+
+  /* Components: buttons */
+  --comp-btn-bg: var(--brand-primary);
+  --comp-btn-fg: var(--brand-on-primary);
+  --comp-btn-radius: var(--sys-radius);
+  --comp-btn-secondary-bg: transparent;
+  --comp-btn-secondary-fg: var(--brand-primary);
+
+  /* Components: cards */
+  --comp-card-bg: var(--brand-surface);
+  --comp-card-border: rgba(0, 0, 0, 0.12);
+  --comp-card-radius: var(--sys-radius);
+  --comp-card-padding: var(--sys-space-6);
+  --comp-card-avatar-bg: var(--brand-primary);
+  --comp-card-avatar-fg: var(--brand-on-primary);
+  --comp-card-meta-fg: var(--brand-muted);
+  --comp-card-featured-border: var(--brand-primary);
+}
+
+/* Event theme: Harbor */
+[data-theme="harbor"] {
+  --brand-primary: #0b7a75;
+  --brand-surface: #f2fbfa;
+  --brand-ink: #0f2e2c;
+  --brand-muted: #4d6b68;
+}
+
+/* Event theme: Ember */
+[data-theme="ember"] {
+  --brand-primary: #c2410c;
+  --brand-surface: #fff8f1;
+  --brand-ink: #3b1d0f;
+  --brand-muted: #7a5544;
+  --brand-font: Georgia, serif;
+}
