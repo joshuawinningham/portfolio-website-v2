@@ -46,6 +46,8 @@ export interface Project {
 	/** Public repository. Omitted when the source is private; the UI then offers a walkthrough on request. */
 	github?: string;
 	live: string;
+	/** Text for the live link. Defaults to "Live demo". */
+	liveLabel?: string;
 }
 
 /**
@@ -203,7 +205,9 @@ export const projects: Project[] = [
 		tech: ["React", "Chart.js", "Fastify", "Supabase"],
 		image: emailKpi,
 		github: "https://github.com/joshuawinningham/10xinbox",
-		live: "https://www.10xinbox.com/",
+		// The Gmail sign-in needs the backend, which is paused; send visitors to the static sample dashboard.
+		live: "https://www.10xinbox.com/#dashboard",
+		liveLabel: "Sample dashboard",
 	},
 	{
 		title: "Miles & Steps Tracker",
