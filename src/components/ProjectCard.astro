@@ -50,7 +50,7 @@ const { project, inDefault, blurb = project.blurb, showBadge = true } = Astro.pr
 				)
 			}
 			<a href={project.live} target="_blank" rel="noopener noreferrer" class="lnk-accent">
-				Live demo <span>→</span>
+				{project.liveLabel ?? "Live demo"} <span>→</span>
 			</a>
 		</div>
 	</div>
