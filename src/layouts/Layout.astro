@@ -14,7 +14,7 @@ interface Props {
 
 	const {
 	title,
-	description = "Josh Winningham is a full-stack developer working in React, Next.js, TypeScript and PostgreSQL, with 3+ years of personal projects after 14+ years of business ownership.",
+	description = "Josh Winningham is a full-stack developer (React, Next.js, TypeScript, PostgreSQL) who also does technical SEO, AEO/GEO and AI search visibility, after 14+ years of business ownership.",
 	image = "/images/og-image.jpg",
 	article = false,
 	noindex = false,
@@ -29,7 +29,7 @@ const canonicalURL = Astro.site
 const ogImageURL = new URL(image, Astro.site ?? Astro.url).href;
 
 const keywords =
-	"Josh Winningham, Full-Stack Developer, Product Engineer, Software Engineer, Web Developer, React, Next.js, TypeScript, Node.js, PostgreSQL, Technical SEO, Structured Data, AI Visibility, WordPress, Portfolio, Phoenix AZ";
+	"Josh Winningham, Full-Stack Developer, Product Engineer, Software Engineer, Web Developer, SEO Specialist, Technical SEO, AEO, GEO, AI Search Visibility, React, Next.js, Astro, TypeScript, Node.js, PostgreSQL, Structured Data, WordPress, Portfolio, Phoenix AZ";
 ---
 
 <!doctype html>
@@ -111,13 +111,16 @@ const keywords =
 					"Web Development",
 					"React",
 					"Next.js",
+					"Astro",
 					"TypeScript",
 					"Node.js",
 					"PostgreSQL",
 					"WordPress",
 					"Technical SEO",
+					"Answer Engine Optimization (AEO)",
+					"Generative Engine Optimization (GEO)",
+					"AI Search Visibility",
 					"Structured Data",
-					"AI Visibility",
 				],
 			})}
 		/>

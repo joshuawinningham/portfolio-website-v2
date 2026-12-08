@@ -60,6 +60,7 @@ export const projects: Project[] = [
 		title: "ScaleVisibility — AI Search Readiness Platform",
 		tag: "Next.js · SaaS",
 		cat: "Next.js",
+		additionalCategories: ["SEO"],
 		featured: true,
 		blurb:
 			"An authenticated AI-search audit platform I built and operate, combining saved reports, citation testing, technical analysis, competitor benchmarking and six public readiness tools.",
@@ -86,6 +87,7 @@ export const projects: Project[] = [
 		title: "It's an Art Party — Multi-City Provider Directory",
 		tag: "Next.js · Marketplace",
 		cat: "Next.js",
+		additionalCategories: ["SEO"],
 		featured: true,
 		blurb:
 			"A production marketplace that lets providers manage free listings and sponsored placements across three live city directories.",
@@ -103,6 +105,7 @@ export const projects: Project[] = [
 		title: "TrueTourney — Youth Sports Tournament Directory",
 		tag: "Next.js · Data Automation",
 		cat: "Next.js",
+		additionalCategories: ["SEO"],
 		anchor: "truetourney",
 		featured: true,
 		blurb:
@@ -168,6 +171,7 @@ export const projects: Project[] = [
 		title: "All Clean Home — Local Service Website",
 		tag: "Astro · Local Business",
 		cat: "Astro",
+		additionalCategories: ["SEO"],
 		blurb:
 			"The marketing site for the Charlotte cleaning company I founded in 2008: Astro 6 and Tailwind v4 with a Formspree estimate form, LocalBusiness and FAQ JSON-LD, sitemap, legacy-URL redirects and GA4.",
 		tech: ["Astro", "Tailwind CSS", "Formspree", "Vercel"],
@@ -296,9 +300,13 @@ export const categories: Array<"All" | ProjectCategory> = [
 /** Skill chips for the About section. */
 export const searchSkills = [
 	"Technical SEO",
-	"Structured data",
+	"AEO / GEO",
+	"AI citation testing",
+	"Structured data (JSON-LD)",
 	"Core Web Vitals",
-	"AI visibility",
+	"Google Search Console",
+	"Local SEO",
+	"Google Business Profile",
 ];
 
 export const frontendSkills = [

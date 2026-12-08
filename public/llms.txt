@@ -1,10 +1,12 @@
 # Josh Winningham
 
-> Full-stack developer and product engineer, based in the Phoenix, AZ area and working remotely. 3+ years of independent web development through personal projects in React, Next.js, TypeScript, Node.js and PostgreSQL, after 14+ years of former business ownership (email audience of 39,200+ subscribers, an online course sold to 670+ customers, first-page Google rankings for national keywords). Founder of ScaleVisibility. Open to remote full-stack developer and product engineer roles.
+> Full-stack developer and product engineer who also does technical SEO, answer engine optimization (AEO), generative engine optimization (GEO) and AI search visibility. Based in the Phoenix, AZ area and working remotely. 3+ years of independent web development through personal projects in React, Next.js, TypeScript, Node.js and PostgreSQL, after 14+ years of former business ownership (email audience of 39,200+ subscribers, an online course sold to 670+ customers, first-page Google rankings for national keywords). Founder of ScaleVisibility. Open to remote full-stack developer and product engineer roles, and to SEO, AEO/GEO and AI search visibility roles.
 
-Primary stack: React, Next.js, TypeScript, Node.js, PostgreSQL, Drizzle ORM, Supabase, Stripe, Vercel, WordPress. Also C#, ASP.NET Core, Python, Flask, Astro, AWS. AI-assisted development with OpenAI Codex, Claude Code, and Cursor.
+Primary stack: React, Next.js, Astro, TypeScript, Node.js, PostgreSQL, Drizzle ORM, Supabase, Stripe, Vercel, WordPress. Also C#, ASP.NET Core, Python, Flask, AWS. AI-assisted development with OpenAI Codex, Claude Code, and Cursor.
 
-Search and marketing background: technical SEO, local SEO, structured data (Schema.org / JSON-LD), metadata and sitemaps, AI citation testing and AI crawler access, Core Web Vitals, email marketing, content marketing, Google Business Profile.
+Search visibility: technical SEO (crawlability, rendering, canonical URLs, metadata, sitemaps, internal linking), structured data (Schema.org / JSON-LD), Core Web Vitals, AEO/GEO (making sites easy for ChatGPT, Perplexity, Gemini and Google AI Overviews to understand and cite), AI citation testing and AI crawler access, Google Search Console, local SEO and Google Business Profile. Part-time SEO specialist at Intrycks (November 2022 to January 2023), doing on-page SEO and Google Business Profile work for client websites. Also email marketing and content marketing.
+
+Search result: TrueTourney earned 2,301 Google organic search clicks from October 13 to November 9, 2026, up 67% from the previous 28 days (Google Search Console).
 
 ## Site
 
@@ -12,13 +14,16 @@ Search and marketing background: technical SEO, local SEO, structured data (Sche
 - [Work](https://www.joshwinningham.com/#work): production case studies and supporting projects
 - [About](https://www.joshwinningham.com/#about): background and skills
 - [Contact](https://www.joshwinningham.com/#contact): contact form and email
-- [Résumé (PDF)](https://www.joshwinningham.com/Joshua_Winningham_Full_Stack_Resume.pdf): two-page full-stack developer résumé
+- [Developer résumé (PDF)](https://www.joshwinningham.com/Joshua_Winningham_Full_Stack_Resume.pdf): two-page full-stack developer résumé
+- [SEO & AI visibility résumé (PDF)](https://www.joshwinningham.com/Joshua_Winningham_SEO_Resume.pdf): technical SEO, AEO/GEO and AI search visibility résumé
 
 ## Production products
 
 - [ScaleVisibility](https://app.scalevisibility.com/): authenticated AI-search readiness audit platform with saved reports, citation testing, competitor benchmarking, Stripe billing, and six public readiness tools (Next.js, PostgreSQL, Supabase, Inngest)
 - [It's an Art Party](https://www.itsanartparty.com/): multi-city provider directory marketplace with city-specific pages, LocalBusiness and ItemList structured data, sitemaps, provider self-service, free and sponsored listings, Clerk auth, Stripe billing, and lifecycle email (Next.js, PostgreSQL)
-- [TrueTourney](https://www.truetourney.com/): youth sports tournament directory with scheduled data refreshes, director submissions, and registration-click reporting (Next.js, Node.js, Upstash Redis)
+- [TrueTourney](https://www.truetourney.com/): youth sports tournament directory with scheduled data refreshes, director submissions, registration-click reporting, and search-friendly event pages with structured data (Next.js, Node.js, Upstash Redis)
+- [ScaleVisibility marketing site](https://www.scalevisibility.com/): Astro site with an MDX blog and six free AI-visibility tools
+- [All Clean Home](https://www.allcleanhome.com/): local service website rebuilt in 2026 with LocalBusiness and FAQ structured data, sitemap and legacy-URL redirects (Astro)
 
 ## Profiles
 
