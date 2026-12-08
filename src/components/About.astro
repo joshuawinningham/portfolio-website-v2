@@ -6,7 +6,7 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 	<div data-r="about" data-reveal class="about-inner">
 		<div class="about-lead">
 			<p class="eyebrow">About</p>
-			<h2 class="about-title">A full-stack developer who has also run the business.</h2>
+			<h2 class="about-title">A developer who builds for search, and has run the business.</h2>
 			<div class="about-stats">
 				<div>
 					<div class="stat-num">5,200+</div>
@@ -37,6 +37,15 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 				670 customers, and earned first-page Google rankings for multiple national
 				keywords.
 			</p>
+			<p class="about-para">
+				Search visibility is part of how I build. I handle technical SEO
+				(crawlability, rendering, structured data, page speed) and AEO/GEO, which
+				means making a site easy for ChatGPT, Perplexity, Gemini, and Google AI
+				Overviews to understand and cite. ScaleVisibility audits exactly that: it
+				crawls a site, checks whether AI assistants cite it, and scores the results
+				against competitors. I have also done on-page SEO and Google Business
+				Profile work for client websites as a part-time SEO specialist at Intrycks.
+			</p>
 			<div data-r="about-skills" class="about-skills">
 				<div>
 					<div class="skill-head">Frontend</div>
@@ -51,7 +60,7 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 					</div>
 				</div>
 				<div class="skill-group-wide">
-					<div class="skill-head">Search &amp; performance</div>
+					<div class="skill-head">Search &amp; AI visibility</div>
 					<div class="chip-row">
 						{searchSkills.map((t) => <span class="skill-chip">{t}</span>)}
 					</div>
@@ -117,7 +126,10 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 		font-size: 17px;
 		line-height: 1.62;
 		color: var(--fg2);
-		margin: 0 0 34px;
+		margin: 0 0 18px;
+	}
+	.about-para:last-of-type {
+		margin-bottom: 34px;
 	}
 	.about-skills {
 		display: grid;
