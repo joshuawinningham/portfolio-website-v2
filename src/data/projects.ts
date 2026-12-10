@@ -67,7 +67,7 @@ export const projects: Project[] = [
 		highlights: [
 			"Own product design, full-stack implementation, deployment and ongoing production operations.",
 			"Built saved audits, AI citation matrices, competitor comparisons and paste-ready technical fixes on Supabase/PostgreSQL with Drizzle ORM.",
-			"Implemented Stripe billing and Inngest background workflows, then extended the product with six public readiness tools.",
+			"Implemented Stripe checkout (switched off for now, as the full audit is free) and Inngest background workflows, plus six public readiness tools.",
 		],
 		tech: [
 			"Next.js 16",

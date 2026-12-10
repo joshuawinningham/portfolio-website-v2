@@ -21,7 +21,7 @@ Search result: TrueTourney earned 2,301 Google organic search clicks from Octobe
 
 ## Production products
 
-- [ScaleVisibility](https://app.scalevisibility.com/): authenticated AI-search readiness audit platform with saved reports, citation testing, competitor benchmarking, Stripe billing, and six public readiness tools (Next.js, PostgreSQL, Supabase, Inngest)
+- [ScaleVisibility](https://app.scalevisibility.com/): authenticated AI-search readiness audit platform with saved reports, citation testing, competitor benchmarking, a free full audit with a free account (Stripe checkout is built but switched off), and six public readiness tools (Next.js, PostgreSQL, Supabase, Inngest)
 - [It's an Art Party](https://www.itsanartparty.com/): multi-city provider directory marketplace with city-specific pages, LocalBusiness and ItemList structured data, sitemaps, provider self-service, free and sponsored listings, Clerk auth, Stripe billing, and lifecycle email (Next.js, PostgreSQL)
 - [TrueTourney](https://www.truetourney.com/): youth sports tournament directory with scheduled data refreshes, director submissions, registration-click reporting, and search-friendly event pages with structured data (Next.js, Node.js, Upstash Redis)
 - [ScaleVisibility marketing site](https://www.scalevisibility.com/): Astro site with an MDX blog and six free AI-visibility tools
