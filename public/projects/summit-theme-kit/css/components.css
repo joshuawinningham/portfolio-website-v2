@@ -1,0 +1,72 @@
+/* components.css · Exercise 1 (Day 1)
+ *
+ * TODO
+ * - .btn and .btn--secondary using only component tokens.
+ * - .card, .card--featured, .card__avatar, .card__title, .card__meta, .card__body.
+ * - event-countdown:not(:defined) fallback style.
+ * - event-countdown::part(unit) once Exercise 4 exposes it.
+ */
+
+body {
+  padding: var(--sys-space-8);
+  font-size: var(--sys-text-lg);
+  background: var(--brand-surface);
+  color: var(--brand-ink);
+  font-family: var(--brand-font);
+}
+
+.btn {
+  display: inline-block;
+  padding: var(--sys-space-2) var(--sys-space-4);
+  background: var(--comp-btn-bg);
+  color: var(--comp-btn-fg);
+  border-radius: var(--comp-btn-radius);
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+}
+
+.btn--secondary {
+  background: var(--comp-btn-secondary-bg);
+  color: var(--comp-btn-secondary-fg);
+  border-color: var(--comp-btn-secondary-fg);
+}
+
+.card {
+  padding: var(--comp-card-padding);
+  background: var(--comp-card-bg);
+  border: 1px solid var(--comp-card-border);
+  border-radius: var(--comp-card-radius);
+}
+
+.card__avatar {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--comp-card-avatar-bg);
+  color: var(--comp-card-avatar-fg);
+  font-weight: 600;
+}
+
+.card__title {
+  margin-top: var(--sys-space-3);
+  margin-bottom: 0;
+  font-size: var(--sys-text-lg);
+}
+
+.card__meta {
+  margin: 0;
+  font-size: var(--sys-text-sm);
+  color: var(--comp-card-meta-fg);
+}
+
+.card__body {
+  margin-top: var(--sys-space-3);
+  margin-bottom: 0;
+}
+
+.card--featured {
+  border-color: var(--comp-card-featured-border);
+}
