@@ -1,0 +1,20 @@
+/* layout.css · Exercise 2 (Day 2) and Exercise 3 (Day 3)
+ *
+ * Exercise 2
+ * - .container: cap width, center it, side padding.
+ * - .site-nav: flex row (brand, links, theme picker).
+ * - .hero: grid with .hero__text and .hero__art.
+ * - .speakers: auto-fit grid of .card.
+ * - .agenda / .agenda__item: grid with a time column and a session column.
+ *
+ * Exercise 3
+ * - Rewrite as mobile first: base styles are one column.
+ * - @media (min-width: 48em): split the hero, add the agenda time column.
+ * - Stack the nav on phones.
+ * - clamp() on .hero__title.
+ * - Check at 375, 768 and 1280 px in DevTools.
+ */
+
+.hero__art svg {
+  max-width: 20rem;
+}
