@@ -7,18 +7,19 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 		<div class="about-lead">
 			<p class="eyebrow">About</p>
 			<h2 class="about-title">A developer who builds for search, and has run the business.</h2>
+			<h3 class="eyebrow stats-title">MaidGrow</h3>
 			<div class="about-stats">
 				<div>
 					<div class="stat-num">5,200+</div>
-					<div class="stat-label">SaaS users served</div>
+					<div class="stat-label">SaaS users</div>
 				</div>
 				<div>
-					<div class="stat-num">14+</div>
-					<div class="stat-label">years of former business ownership</div>
+					<div class="stat-num">338</div>
+					<div class="stat-label">Peak paying subscribers</div>
 				</div>
 				<div>
-					<div class="stat-num">39,200+</div>
-					<div class="stat-label">email subscribers grown</div>
+					<div class="stat-num">$6,422</div>
+					<div class="stat-label">Peak monthly recurring revenue</div>
 				</div>
 			</div>
 		</div>
@@ -31,8 +32,15 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 				tournament directory — handling authentication, payments, email workflows,
 				city-specific pages, structured data, and technical SEO myself. Before that,
 				I owned and operated businesses for 14+ years, from July 2008 through January
-				2023. At MaidGrow I oversaw an estimate calculator used by more than 5,200
-				cleaning business owners. At Cleaning Business Academy I built an email
+				2023.
+			</p>
+			<p class="about-para">
+				I oversaw the development and launch of MaidGrow, a SaaS estimate calculator
+				used by more than 5,200 cleaning business owners. At its June 2021 peak,
+				MaidGrow had 338 paying subscribers generating $6,422 in monthly recurring revenue.
+			</p>
+			<p class="about-para">
+				At Cleaning Business Academy I built an email
 				audience of more than 39,200 subscribers, sold an online course to more than
 				670 customers, and earned first-page Google rankings for multiple national
 				keywords.
@@ -103,23 +111,26 @@ import { searchSkills, frontendSkills, backendSkills } from "../data/projects";
 		margin: 0 0 26px;
 		font-variation-settings: "opsz" 40;
 	}
-	.about-stats {
-		display: flex;
-		gap: 24px;
-		flex-wrap: wrap;
+	.stats-title {
+		padding-bottom: 10px;
+		border-bottom: 1px solid var(--line);
 	}
-	.about-stats > div {
-		flex: 1 1 110px;
+	.about-stats {
+		container-type: inline-size;
+		display: grid;
+		grid-template-columns: 1fr 0.9fr 1.2fr;
+		gap: 4%;
 	}
 	.stat-num {
 		font-family: "Newsreader", serif;
-		font-size: 38px;
+		font-size: clamp(26px, 9cqi, 38px);
 		color: var(--primary);
 		line-height: 1;
 	}
 	.stat-label {
-		font-size: 12.5px;
-		color: var(--fg3);
+		font-size: 13px;
+		color: var(--fg2);
+		text-wrap: balance;
 		margin-top: 4px;
 	}
 	.about-para {
